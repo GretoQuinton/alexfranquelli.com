@@ -46,6 +46,14 @@ Pages CMS reads `.pages.yml` and edits the same GitHub Markdown files. Publicati
 
 The master migration tracker records provenance, canonical/version decisions, build readiness and legacy redirect mappings.
 
+## Adding an article
+
+- Record the original publication URL in `originalUrl` only when the page is confirmed to correspond to the article and outlet. Never guess a URL.
+- Set `originalUrlStatus` to `live` when the original shows the article and byline, `dead` for a missing article or unrelated replacement site, or `unchecked` for blocked, paywalled, timed-out or uncertain pages. Do not bypass access restrictions.
+- Look for an archived copy for both live and dead originals. Check Wayback captures with and without www, HTTP and HTTPS. Open the capture and confirm the title, byline and full text; prefer the earliest qualifying capture. Store its exact HTTPS Wayback URL in `archiveUrl`. Request a Save Page Now capture for live originals without a qualifying copy, then verify it before recording it.
+- Leave unknown URLs empty and record unresolved items in the audit report. Do not invent dates, URLs or capture timestamps.
+- The production build warns, without failing, for published articles with an original URL but no status, or a dead original without an archive URL. Run `node scripts/check-publication-links.mjs --report` from this folder to produce a CSV inventory of stored link metadata, including drafts. This inventory does not replace checking the pages themselves.
+
 ## Search and redirects
 
 Pagefind indexes article bodies after the Astro build. The `/writing` interface combines full-text results with the archive filters.

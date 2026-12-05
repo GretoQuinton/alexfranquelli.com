@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "astro dev",
-    "build": "astro build && node scripts/check-core-routes.mjs && node scripts/check-redirects.mjs && pagefind --site dist",
+    "build": "node scripts/check-publication-links.mjs && astro build && node scripts/check-core-routes.mjs && node scripts/check-redirects.mjs && pagefind --site dist",
     "preview": "astro preview",
     "preview:cloudflare": "npm run build && wrangler preview",
     "deploy": "npm run build && wrangler deploy"
@@ -15,6 +15,7 @@
   },
   "devDependencies": {
     "pagefind": "^1.4.0",
-    "wrangler": "^4.138.0"
+    "wrangler": "^4.138.0",
+    "yaml": "^2.8.0"
   }
 }
