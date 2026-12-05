@@ -28,6 +28,7 @@ tracklist:
 originalUrl: "https://www.ondarock.it/recensioni/2011-neo-neoclassico/"
 featured: false
 draft: false
+originalUrlStatus: "live"
 ---
 
 <p>Poco più di due anni addietro avevamo scritto di come i Neo ambissero a una  decomposizione creativa più che ad una scrittura schematica e per forza di cose canonica.  L’avevamo detto puntando il dito al loro baricentro musicale mobile e destabilizzante. L’avevamo detto semplicemente perché avevamo ascoltato “Water Resistance” un numero di volte sufficiente (e necessario) a farcelo per lo meno apprezzare se non comprendere. A distanza di qualche luna possiamo ammettere che quel dito continua a muoversi e lo fa seguendo ancora un movimento instabile, colorato e disparo come i numeri civici di una via messi apparentemente a caso. Apparentemente. Perché la musica dei Neo non sembra nascere jazz; vi diventa. Nasce punk, blues urbano e flusso di coscienza per poi, solo poi, divenire qualcosa che somiglia all’Ornette Coleman di “Change of the Century” o all’ultimo, genialmente impalpabile Coltrane.</p>

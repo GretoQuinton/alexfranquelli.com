@@ -9,6 +9,7 @@ type: "Review"
 originalUrl: "https://thequietus.com/quietus-reviews/piano-interrupted-the-unified-field-review/"
 featured: false
 draft: false
+originalUrlStatus: "live"
 ---
 
 <p>Long before the commodification of romanticism, before its subjugation to the needs of a tertiary sector-lead society and the serious business of Chinese restaurant background music, long before all that and something else, there was a time when namedropping Claude Debussy, the Schumanns and Frédéric Chopin at meals was considered acceptable and a rather decent silence filler between the casserole and the pudding. When London-born pianist and composer Tom Hodge and French electro-acoustic producer Franz Kirmann joined forces and came up with an album, Two By Four, in 2012, the idea of interrupting a piano with electronic digressions sounded like a great and innovative concept. What about Alva Noto and Ryuchi Sakamoto, I hear you say. Yes, just like their Vrioon (2002) or Summvs nine years later. But without the glitch, the angularity and the tricky formulas behind the walls of white noise and sensuality.</p>

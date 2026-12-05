@@ -24,6 +24,13 @@ jobs:
           node-version: 22
       - run: npm install
       - run: npm run build
+      - name: Export publication-link inventory
+        run: node scripts/check-publication-links.mjs --report
+      - name: Upload publication-link inventory
+        uses: actions/upload-artifact@v4
+        with:
+          name: publication-link-inventory
+          path: astro-rebuild/publication-link-inventory.csv
       - run: npx wrangler deploy --dry-run
 
       - name: Smoke-test visitor counter

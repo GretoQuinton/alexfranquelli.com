@@ -8,6 +8,8 @@ language: "English"
 type: "Review"
 featured: false
 draft: false
+originalUrl: "https://www.allaboutjazz.com/crimeways-the-remote-viewers-self-produced-review-by-alex-franquelli"
+originalUrlStatus: "live"
 ---
 
 <p>The Remote Viewers</p>

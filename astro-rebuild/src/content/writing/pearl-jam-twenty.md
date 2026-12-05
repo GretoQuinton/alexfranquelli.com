@@ -9,6 +9,8 @@ type: "Review"
 byline: "Alex Franquelli"
 featured: false
 draft: false
+originalUrl: "https://www.ondarock.it/recensioni/2011_pearljam/"
+originalUrlStatus: "live"
 ---
 
 <p>Titolo: Pearl Jam Twenty<br />Regista: Cameron Crowe<br />Durata: 119 minuti<br />di Alex Franquelli</p>

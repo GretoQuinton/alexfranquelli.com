@@ -10,6 +10,7 @@ byline: "Alex Franquelli"
 originalUrl: "https://www.ondarock.it/recensioni/2009_dredg/"
 featured: false
 draft: false
+originalUrlStatus: "live"
 ---
 
 <p>Se c'e' una cosa che i Dredg sanno fare bene e' scrivere canzoni. Non e' vuota retorica ma la constatazione del fatto che la differenza sostanziale tra il saper suonare e il saper comporre e' la stessa che passa tra il restare a galla col salvagente e il saper nuotare.</p>

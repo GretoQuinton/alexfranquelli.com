@@ -8,6 +8,7 @@ language: "Italian"
 type: "Review"
 byline: "Alex Franquelli"
 originalUrl: "http://www.musicboom.it/mostra_recensioni.php?Unico=20040609040000"
+originalUrlStatus: "dead"
 featured: false
 draft: false
 ---

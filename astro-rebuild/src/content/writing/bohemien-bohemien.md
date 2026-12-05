@@ -10,6 +10,7 @@ byline: "Alex Franquelli"
 originalUrl: "https://www.indieforbunnies.com/2013/02/27/bohemien-st/"
 featured: false
 draft: false
+originalUrlStatus: "live"
 ---
 
 <p>Non è il tempo ad essersi fermato e non sarà un album a riportare indietro le memorie di decadi fumose di ghiaccio secco e vapori alcolici da Stock 84. L’eroina è una presenza nitida: ha cambiato nome, sale su per il naso ma poi il percorso è il medesimo e scivola su, verso l’alto come un nodo scorsoio ad aprire per chiudere. I Bohémien c’erano e ci sono: non hanno cambiato nome e l’estetica rimane appesa a ciò che poi, comunque, davvero conta: i bassi, il ritmo, le melodie e l’attitudine. Quella brutta bestia della memoria è rimasta chiusa in un romanzo di Bret Easton Ellis ma non ci vuole poi molto a riprenderla e a farla vivere come se nulla fosse. I romani Bohémien, d’altronde, potreste non ricordarli probabilmente perché nel 1985 non eravate ancora nati, eppure quando uscì quel demo, “Sangue e Arena”, in molti si chiesero cosa avesse di peculiare una band che suonava così esotica da sembrava inglese.</p>

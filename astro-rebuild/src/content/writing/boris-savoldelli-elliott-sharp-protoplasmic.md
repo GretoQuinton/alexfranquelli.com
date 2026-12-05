@@ -7,6 +7,8 @@ type: "Review"
 byline: "Alex Franquelli"
 featured: false
 draft: false
+originalUrl: "https://www.ondarock.it/recensioni/2009_savoldellisharp/"
+originalUrlStatus: "live"
 ---
 
 <p>Boris Savoldelli / Elliott Sharp – Protoplasmic</p>

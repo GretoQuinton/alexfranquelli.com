@@ -8,6 +8,8 @@ language: "English"
 type: "Review"
 featured: false
 draft: false
+originalUrl: "https://www.allaboutjazz.com/things-change-marty-ehrlich-via-veneto-jazz-review-by-alex-franquelli/"
+originalUrlStatus: "live"
 ---
 
 <p>The whole point, when it comes to marching bands, is that they have to well, stroll around while playing their instruments. I guess, you guess, that the whole point is lost on CD, where the mono-dimensional (time) facet of the spectrum monopolises the dynamics of the whole. Things Change makes obviously no exception, but does it matter? Not at all.</p>

@@ -7,6 +7,7 @@ displayDate: "2004-08-07"
 language: "Italian"
 type: "Live report"
 originalUrl: "http://www.musicboom.it/mostra_art.php?categoria=concerti&Unico=20040823053252"
+originalUrlStatus: "dead"
 featured: false
 draft: false
 ---

@@ -7,6 +7,7 @@ displayDate: "2004-12-30"
 language: "Italian"
 type: "Review"
 originalUrl: "http://www.musicboom.it/mostra_recensioni.php?Unico=20041229074832"
+originalUrlStatus: "dead"
 featured: false
 draft: false
 ---

@@ -9,6 +9,8 @@ type: "Review"
 byline: "Alex Franquelli"
 featured: false
 draft: false
+originalUrl: "https://www.allaboutjazz.com/city-of-nets-the-remote-viewers-self-produced-review-by-alex-franquelli"
+originalUrlStatus: "live"
 ---
 
 <p>The Remote Viewers<br />City Of Nets</p>

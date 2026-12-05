@@ -11,6 +11,8 @@ image: "https://images.squarespace-cdn.com/content/v1/658e990e3cae2759c6d9f2ff/1
 imageAlt: "Artwork or image associated with Enten Hitti - “La Solitudine del Sole”"
 featured: false
 draft: false
+originalUrl: "https://www.ondarock.it/recensioni/2011_entenhitti/"
+originalUrlStatus: "live"
 ---
 
 <p>ENTEN HITTI<br />La Solitudine del Sole<br />(Hic Sunt Leones) 2011<br />World, folk, electronic, minimal</p>

@@ -10,6 +10,7 @@ byline: "Alex Franquelli"
 originalUrl: "https://thequietus.com/quietus-reviews/charlemagne-palestine-z-ev-rubhitbangklanghear-rubhitbangklangear-review/"
 featured: false
 draft: false
+originalUrlStatus: "live"
 ---
 
 <p>The ringing, the jangling, the clanging, the dinging. The banging, the bumping, the rumbling, the knocking. There must be an alternative Earth, somewhere, sometime, where two similar aesthetics have already met. One where the purity of sound could vibrate for an indefinite amount of what resembled ‘time’ and ‘distance’; one where waves propagated in a setting of no beauty or ambience: the matter and its shapes eventually destroyed the essence of sound and light. Will a giant teddy bear restore the artlessness of a memory somehow embedded in our subconscious? Can a toy cavort with the solemn albeit easily mislead human conscious? No, it can’t, but it can try.</p>

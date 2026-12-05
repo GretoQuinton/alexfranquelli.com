@@ -9,6 +9,8 @@ type: "Review"
 byline: "Alex Franquelli"
 featured: false
 draft: false
+originalUrl: "https://www.indieforbunnies.com/2012/07/18/ulver-childhood%E2%80%99s-end/"
+originalUrlStatus: "live"
 ---
 
 <p>Ulver Childhood’s End</p>

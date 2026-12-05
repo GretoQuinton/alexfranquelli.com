@@ -12,6 +12,7 @@ image: "https://images.squarespace-cdn.com/content/v1/658e990e3cae2759c6d9f2ff/1
 imageAlt: "Artwork or image associated with Keren Ann - “101”"
 featured: false
 draft: false
+originalUrlStatus: "live"
 ---
 
 <p>Keren Ann<br />101<br />(EMI, 2011)<br />di Alex Franquelli<br />Sito Ufficiale<br />Voto: 6</p>

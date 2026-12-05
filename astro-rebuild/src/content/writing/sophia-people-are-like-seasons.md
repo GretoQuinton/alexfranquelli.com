@@ -1,12 +1,14 @@
 ---
 title: "Sophia - People Are Like Seasons"
 slug: "sophia-people-are-like-seasons"
-publication: "Kronic"
-publicationDate: "2003-12-29"
-displayDate: "2003-12-29"
+publication: "Musicboom"
+publicationDate: "2004-01-30"
+displayDate: "2004-01-30"
 language: "Italian"
 type: "Review"
-originalUrl: "http://www.kronic.it/artGet.aspx?aID=2&sID=9295"
+originalUrl: "http://www.musicboom.it/mostra_recensioni.php?Unico=20040130154913"
+originalUrlStatus: "unchecked"
+archiveUrl: "https://web.archive.org/web/20050110114413/http://www.musicboom.it/mostra_recensioni.php?Unico=20040130154913"
 featured: false
 draft: false
 ---
