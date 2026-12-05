@@ -8,6 +8,7 @@ language: "Italian"
 type: "Live report"
 byline: "Alex Franquelli"
 originalUrl: "http://www.musicboom.it/mostra_art.php?categoria=concerti&Unico=20040705021516"
+originalUrlStatus: "dead"
 featured: false
 draft: false
 ---
