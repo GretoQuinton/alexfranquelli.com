@@ -7,41 +7,40 @@ displayDate: "2003-12-01"
 language: "Italian"
 type: "Live report"
 byline: "Alex Franquelli"
-originalUrl: "http://www.kronic.it/artGet.aspx?aID=4&sID=212"
+description: "01/12/2003, Camden Barfly @ Londra (UK)"
+originalUrl: "http://www.kronic.it/liv_get.asp?sId=212"
+originalUrlStatus: "dead"
+archiveUrl: "https://web.archive.org/web/20040309132140/http://www.kronic.it:80/liv_get.asp?sId=212"
 featured: false
 draft: false
 ---
 
-<p>The A.M. live @ The Barfly, Londra (UK)</p>
+<p>Una serata che non sarebbe dovuta essere</p>
 
-<p>01/12/03</p>
+<p>Esserci è un pò chiedere di ritornare all’atmosfera di quel giorno a Roskilde.</p>
 
-<p>The A.M. @ London</p>
+<p>L’aria calda che proveniva dalle spie accentuava il sonoro di un’immagine ora sfocata ma in quel momento così assurda e così reale. Jeff Buckley moriva ed era troppo presto anche per decretarne la morte. La fine per un’artista è sui banchi del “Nice Price” che ne spingono l’epilogo oltre la fine fisica in un funereo grigiore da luogo comune e topici di circostanza maledetta e informe come un sano commercio di nulla e arte.</p>
 
-<p>di</p>
+<p>Questa sera però ci sono solo loro: ciò che resta è qui e vive la propria esistenza di suoni e colori che esplodono nell’animosità elegante di Utopia e la sua grazia nervosa tinge di colori vivi anche il calore livido del palco e dei suoi occupanti . Il Barfly sembra una capsula che sparisce in un buco nero di vapore e The A.M. sono qui per dimostrare di dovere poco al passato e di puntare dritti al cuore della propria musica. Si prosegue con “Changeling” e non ho più il tempo di pensare ad altro che non sia il presente che ho davanti agli occhi e che trova nei movimenti sensuali e controllati di Michael Tighe e compagni quasi una metafora della loro proposta musicale così istintiva e così fisica nella sua grazia.</p>
 
-<p>Alex Franquelli</p>
+<p>Il pubblico gradisce e presto si arriva al loro primo singolo “If I Was The Sheriff”, dove il tributo a certe sonorità inglesi fine anni ’80 si incontra col beat ed asprezze tinte di blues elettrico e urbano.</p>
 
-<p>C’erano tutti. Impiegati e sfaccendati, artisti e individui soli e amari. Poi c’era il sapore della decadenza storica del rock e qualcosa di insoluto e strano – quasi un odore grigio e latente di fronte ai nostri occhi. E’ solo una sera ma per un momento mi sembra di rivivere la gioia e la depressione di qualcosa che non esiste piu’ su questa terra, quando bastava un sospiro per togliere il velo dalla memoria e darle nuovi motivi e nuove emozioni per cui sperare.</p>
+<p>Il resto del set conosce le atmosfere più soft di “Transgression” e “It’s Pouring”, dove a farla da padrone è un groove quasi progressivo ed inesorabile come un intenso crescere.</p>
 
-<p>Ieri sera c’erano solo “gli altri” e non ne avrei voluto di diversi.</p>
+<p>Le dinamiche percussive di Parker Kindred distribuiscono ritmo e passione al calore complessivo della musica, mentre Andrew Wyatt sembra elargire una costante spinta ritmica eccentrica al vortice delle idee sulle quali si basano i The A.M.</p>
 
-<p>The AM sono una band che non doveva esistere. Non sarebbe mai “stata” se la morte non avesse strappato Jeff Buckley alla Terra e ne avesse fatto un qualunque defunto da compilation, un CD nello scaffale delle svendite o, cosa più aberrante ancora, un incompiuto agli occhi dei tanti, troppi, che non hanno mai saputo vederne l’amarezza nel cantato graffiante ma solo un giocoliere un po’ reietto e parecchio maledetto dal tempo, dalla vita e dalle donne.</p>
+<p>“Spellound”, “It’s Not For Me” e “Chanay” sono una cascata di malinconia e solitudine nell’atmosfera ora silenziosa ed assorta del locale.</p>
 
-<p>Ieri sera comunque c’erano i suoi ex musicisti e compagni e le gemme del loro, bellissimo, omonimo debutto. C’era la rabbia mal sopita di If I Was The Sheriff a fare da intro, la musicalità sfuggevole di Utopia (forse l’unico brano adatto ad una programmazione radiofonica di medio livello).</p>
+<p>Tre parole scambiate col resto del mondo e la band torna a concentrarsi su se stessa, a ricercare all’interno del proprio cerchio il feeling da riversare nel clima fumoso della sala.</p>
 
-<p>Si inizia infatti con quest’ultima ed e’ la sensualità del singer Michael Tighe e la sua vocalita’ sospirata, pigra e così poco cantata ad infuocare le ritmiche di Parker Kindred e Andrew Wyatt; mentre la sala, con la sua piccola vita assortita, sparisce nel buio della strana capsula del Barfly e resta solo il fumo greve a nascondermi il palco tra i colpi del basso che mi arrivano dritti al petto e la fantasia di un brano come Changeling che dedicherei tranquillamente ad ogni giornata triste che ognuno di noi ha e ringrazia di poter vivere.</p>
+<p>Siamo verso la fine e non resta neanche il tempo per dei bis. Il concerto ci chiude con “Colors Are Beginning To Deepen” che, ironia della sorte, sembra la descrizione di ciò che stiamo vivendo alla fine della serata.</p>
 
-<p>Il silenzio e il respiro crescono d’intensità con le prime note di It’s Pouring; intrise (dal vivo anche più che su disco) di intima paura di solitudini e pioggia (“It’s pouring and the rain is my lover”).</p>
+<p>È un attimo, un lampo di aria e luce ed il trio sparisce come era venuto.</p>
 
-<p>Un minuto di pausa, tre parole scambiate col resto del mondo e si ricomincia a vacillare nel buio. Ora sembra che tutto ruoti intorno ad una chitarra ed una voce – ma e’ solo un crocevia sonoro prima di tornare ad un flusso elettrico discreto con It’s Not For Me ed il suo vago sapore blues tagliato da un clima notturno ed intimista quasi fino alla metafora stessa di una canzone degli The A.M…</p>
+<p>Sembro riaprire gli occhi solo quando delle scintille di luce appaiono finalmente tra la coltre di aria calda e colori sfumati. Forse come quella volta a Roskilde ma con meno fretta perché il tempo, stavolta, non corre maledetto e triste come un ultimo arrivederci…</p>
 
-<p>L’ormai celebre (per me lo e’: il loro CD non riesce ad uscire dal mio stereo) Spellbound con le sue  progressioni e scale e suoni al limite della melodia più semplice e più viva -  come non ti saresti mai aspettato ascoltando il resto dell’album – porta con sé un bagaglio di sofferenza e passione violenta e testarda come una voglia di luce.</p>
+<p>Parlo con Michael Tighe che mi spiega come vede l’Italia e mi chiede come mai sia così difficile suonare da noi nonostante parecchia gente ami i The A.M.. La risposta non ce l’ho e la domanda è noiosa per quante volte mi è stata posta da queste parti.</p>
 
-<p>Siamo verso la fine e non una parola di troppo, non un attimo per riprendere fiato o raccontarsi.</p>
+<p>Quasi indispettito faccio per andarmene quando, dopo aver salutato l’ormai familiare staff del locale, sto per inciampare tra i miei pensieri e la nebbia oramai quasi del tutto diradata.</p>
 
-<p>La musica ha il sopravvento su tutto e tutti noi. Isolation e la sua grinta nervosa, Chanay e la sua psichedelica cristallina e colorata di suoni, Deep City Diver e il suo ritorno ad immagini urbane poco allegre e, per questo, reali e vissute.</p>
-
-<p>Mi torna in mente di nuovo la gente ora che il fumo si dirada, sparisce in alto e le scintille di luce appaiono di nuovo davanti ai miei occhi semi-chiusi dal calore e dal vapore grigio della notte.</p>
-
-<p>Ringrazio e stringo la mano al gruppo, spingo me stesso tra la discreta folla e m’incammino via. “Let’s live it in the light ‘cause I only want to be happy”. E’ irreale la notte. A volte quasi quanto le parole.</p>
+<p>Un gran bel concerto fatto non solo di presente ma anche di memorie e passato per una band che vive il suo giorno migliore nonostante sarebbe stato meglio non fosse mai esistita.</p>

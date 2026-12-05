@@ -1,12 +1,14 @@
 ---
 title: "Funeral For A Friend - Casually Dressed And Deep In Conversation"
 slug: "funeral-for-a-friend-casually-dressed-and-deep-in-conversation"
-publication: "Kronic"
-publicationDate: "2004-02-16"
-displayDate: "2004-02-16"
+publication: "Musicboom"
+publicationDate: "2004-02-25"
+displayDate: "2004-02-25"
 language: "Italian"
 type: "Review"
-originalUrl: "http://www.kronic.it/artGet.aspx?aID=2&sID=9524"
+originalUrl: "http://www.musicboom.it/mostra_recensioni.php?Unico=20040216151427"
+originalUrlStatus: "unchecked"
+archiveUrl: "https://web.archive.org/web/20050201082118/http://www.musicboom.it/mostra_recensioni.php?Unico=20040216151427"
 featured: false
 draft: false
 ---
