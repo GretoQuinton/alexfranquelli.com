@@ -8,6 +8,8 @@ language: "English"
 type: "Review"
 featured: false
 draft: false
+originalUrl: "https://www.allaboutjazz.com/einar-scheving-land-mins-fodur-by-alex-franquelli"
+originalUrlStatus: "live"
 ---
 
 <p>It is jazz, all right. But it is that kind of jazz that manages to flow in a natural, effortless way. The rigid canons of composition are refined by a clever approach to folk music, which in Land Míns Föður (The Land of My Father) ceases to be a mere echo in an otherwise contemporary context to become the lens through which relatively recent influences are filtered and acknowledged. Drummer Einar Scheving is one of the most prolific and praised musicians in Iceland today. His taking part in a myriad of projects—from saxophonist Joel Palsson's Horn (Flugur, 2010) to the elegantly theatrical eclecticism of singer Stevie Holland on More That Words Can Say (150 Music, 2006) —has probably contributed to crafting and honing a style that is undoubtedly personal and heartfelt.</p>

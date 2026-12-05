@@ -8,6 +8,8 @@ language: "English"
 type: "Live report"
 featured: false
 draft: false
+originalUrl: "https://thequietus.com/news/slint-live-review/"
+originalUrlStatus: "live"
 ---
 
 <p>I have grown up not wanting to see Slint live. I wanted them to play in no place other than a pond, with only the sound sticking out of the water, as if it were coming from a natural, maternal womb. No colours, no “helloes” and no “goodbyes”: just water and sound. And silence all around. And no Tweez, please, not at all.</p>

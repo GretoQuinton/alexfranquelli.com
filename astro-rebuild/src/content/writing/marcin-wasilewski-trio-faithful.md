@@ -11,6 +11,8 @@ image: "https://images.squarespace-cdn.com/content/v1/658e990e3cae2759c6d9f2ff/1
 imageAlt: "Artwork or image associated with Marcin Wasilewski Trio - “Faithfull”"
 featured: false
 draft: false
+originalUrl: "https://www.ondarock.it/recensioni/2011_marcin/"
+originalUrlStatus: "live"
 ---
 
 <p>Se il predecessore “January” attestava l’effettiva valenza di un nuovo fenomeno in ambito jazzistico, il nuovo “Faithful” ne conferma le doti e il talento ad un livello, se possibile, più alto. L’hype che circonda il trio polacco basterebbe da solo a scoraggiare un moto di genuina curiosità e interesse relegandolo a semplice meteora del firmamento musicale, eppure così facendo rischieremmo d’ignorare uno sforzo artistico sicuramente al di sopra di una media orfana, ultimamente, di grandi uscite a livello qualitativo.</p>

@@ -10,6 +10,7 @@ byline: "Alex Franquelli"
 originalUrl: "https://www.ondarock.it/recensioni/2011_dangermouseluppi/"
 featured: false
 draft: false
+originalUrlStatus: "live"
 ---
 
 <p>All’uomo della strada piace sicuramente “Rome” di Danger Mouse e Daniele Luppi. Ascoltandolo come farebbe lui - e lo conosciamo, lo conosciamo bene - c’è quel basso rutilante che lo riporta ai tempi belli, agli audaci ascolti che ora gli sfuggono ma che lega a dei ricordi che è sicuro di avere. Ma è tutto così indefinito, latente, fuori fuoco. Eppure sente che “Rome” un poco gli appartiene perché quel suo suonare vecchio lo riporta giovane e mentre la mente si apre si chiude su se stessa implodendo in un caldo sogno analogico.</p>

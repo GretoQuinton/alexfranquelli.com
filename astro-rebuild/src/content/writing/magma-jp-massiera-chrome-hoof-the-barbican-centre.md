@@ -10,6 +10,7 @@ type: "Live report"
 byline: "Alex Franquelli"
 featured: false
 draft: false
+originalUrlStatus: "live"
 ---
 
 <p>Magma + JP Massiera + Chrome Hoof </p>

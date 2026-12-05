@@ -9,6 +9,8 @@ type: "Review"
 byline: "Alex Franquelli"
 featured: false
 draft: false
+originalUrl: "https://www.indieforbunnies.com/2012/04/02/we-were-promised-jetpacks-in-the-pit-of-the-stomach/"
+originalUrlStatus: "live"
 ---
 
 <p>We Were Promised Jetpacks<br />In the Pit of the Stomach <br />[ Fat Cat - 2012 ]<br />Similar Artist: Interpol, Biffy Clyro, Arctic Monkeys<br />Rating: 2/5</p>

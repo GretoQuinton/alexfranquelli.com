@@ -7,6 +7,8 @@ type: "Review"
 byline: "Alex Franquelli"
 featured: false
 draft: false
+originalUrl: "https://www.ondarock.it/recensioni/2011_savoldelli/"
+originalUrlStatus: "live"
 ---
 
 <p>Boris Savoldelli<br />“Biocosmopolitan”<br />(Moonjune), 2011</p>

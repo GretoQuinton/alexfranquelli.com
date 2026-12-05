@@ -9,6 +9,8 @@ type: "Review"
 byline: "Alex Franquelli"
 featured: false
 draft: false
+originalUrl: "https://thequietus.com/quietus-reviews/ulver-messe-ix-vix-review/"
+originalUrlStatus: "live"
 ---
 
 <p>Ulver<br />Messe I.X–VI.X</p>

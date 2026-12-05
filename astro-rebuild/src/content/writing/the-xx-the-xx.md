@@ -7,6 +7,8 @@ type: "Review"
 byline: "Alex Franquelli"
 featured: false
 draft: false
+originalUrl: "https://www.ondarock.it/recensioni/2009_xx/"
+originalUrlStatus: "live"
 ---
 
 <p>The XX – XX</p>

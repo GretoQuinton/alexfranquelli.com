@@ -8,6 +8,8 @@ language: "English"
 type: "Review"
 featured: false
 draft: false
+originalUrl: "https://www.allaboutjazz.com/starfire-jaga-jazzist-harmonia-mundi-review-by-alex-franquelli"
+originalUrlStatus: "live"
 ---
 
 <p>First things first: let's leave the definition of Jaga Jazzist music for last. Or, better, let's not even consider using labels. Let's not rush to conclusions, let's not fall in the sweet traps of music criticism where one plunges in forced by adjectives, hyperboles, comparisons, clever rhetoric and assorted namedropping. First things first, we said, as if it were easy to define an ensemble which has rewritten the history of European contemporary jazz by adding progressive, noise, classical and electronic twists and turns to the mix.</p>

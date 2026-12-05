@@ -8,6 +8,8 @@ language: "English"
 type: "Live report"
 featured: false
 draft: false
+originalUrl: "https://www.allaboutjazz.com/the-necks-at-cafe-oto-london-uk-the-necks-by-alex-franquelli/"
+originalUrlStatus: "live"
 ---
 
 <p>The Necks<br>Cafe Oto<br>London<br>October 8, 2014</p>

@@ -9,6 +9,8 @@ type: "Review"
 byline: "Alex Franquelli"
 featured: false
 draft: false
+originalUrl: "https://www.ondarock.it/recensioni/2003_manitoba/"
+originalUrlStatus: "live"
 ---
 
 <p>Manitoba<br />Up In Flames</p>
