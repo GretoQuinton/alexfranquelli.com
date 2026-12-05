@@ -81,7 +81,7 @@ const articleJsonLd=JSON.stringify({
   inLanguage:lang,
   publisher:d.publication?{'@type':'Organization',name:d.publication}:undefined,
   image:imageUrl?[imageUrl]:undefined,
-  isBasedOn:d.originalUrl||undefined
+  isBasedOn:(originalStatus==='dead'?d.archiveUrl:d.originalUrl)||undefined
 });
 ---
 <BaseLayout title={d.title+' — Alex Franquelli'} description={pageDescription} type="article" image={imageUrl} jsonLd={articleJsonLd}>
@@ -101,9 +101,10 @@ const articleJsonLd=JSON.stringify({
       {recordFacts.map(fact=><span><strong>{fact.label}</strong> {fact.value}</span>)}
     </div>}
     {originalStatus==='live'&&d.originalUrl&&<a class="original-link" href={d.originalUrl} target="_blank" rel="noopener">View original publication ↗</a>}
-    {originalStatus==='dead'&&d.archiveUrl&&<a class="original-link" href={d.archiveUrl} target="_blank" rel="noopener">View archived publication ↗</a>}
+    {originalStatus==='live'&&d.archiveUrl&&<>{' · '}<a class="original-link" href={d.archiveUrl} target="_blank" rel="noopener"><small>Archived copy ↗</small></a></>}
+    {originalStatus!=='live'&&d.archiveUrl&&<a class="original-link" href={d.archiveUrl} target="_blank" rel="noopener">View archived publication ↗</a>}
     {originalStatus==='dead'&&!d.archiveUrl&&<p class="original-note">The original publication is no longer online.</p>}
-    {(originalStatus==='unchecked'||!originalStatus)&&d.originalUrl&&<a class="original-link" href={d.originalUrl} target="_blank" rel="noopener">Original publication (link unverified) ↗</a>}
+    {(originalStatus==='unchecked'||!originalStatus)&&!d.archiveUrl&&d.originalUrl&&<a class="original-link" href={d.originalUrl} target="_blank" rel="noopener">Original publication (link unverified) ↗</a>}
     {(!d.publicationDate||!d.publication)&&<p class="verification-note">Some archive metadata is still being verified. <a href="/contact">Corrections are welcome.</a></p>}
   </header>
   {resolvedImage&&<figure class:list={['article-image',/review/i.test(d.type||'')&&'article-image-cover']}>
